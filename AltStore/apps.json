@@ -18,7 +18,7 @@
                 "web": "https://github.com/driftywinds/"
             },
             "developerName": "Tonwalter888",
-            "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.39/7002adf2-0cdb-44ea-be53-bb54184846YM.ipa",
+            "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/70141015-6cd5-4c7e-90ad-7911d1cfd0YM.ipa",
             "iconURL": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
             "localizedDescription": "https://t.me/+rvcObIvOpctiMDI9\n\nA modified version of Youtube",
             "name": "YouMod + Tweaks (driftywinds)",
@@ -30,8 +30,8 @@
             "size": 130097628,
             "subtitle": "A flexible enhancer for YouTube on iOS | If you want to donate: - https://ko-fi.com/driftywinds",
             "tintColor": "e22a41",
-            "version": "21.46.3",
-            "versionDate": "2026-11-17",
+            "version": "21.47.6",
+            "versionDate": "2026-11-24",
             "versionDescription": "• Updated YouTube to 21.46.3\n• Tweak is using 2.0.0"
         },
         {
@@ -77,7 +77,7 @@
             "beta": false,
             "bundleIdentifier": "com.burbn.instagram",
             "developerName": "Ryuk",
-            "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.39/b90531e1-0fa0-479b-9d7f-05fc03e09efR.ipa",
+            "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/cdc385ef-d61a-4d94-baee-67768fd7057R.ipa",
             "iconURL": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/refs/heads/master/AltStore/assets/Instagram_logo_2022.svg.png",
             "localizedDescription": "Just look up information for SCInsta if you're confused about usage",
             "name": "Instagram (RyukGram)",
@@ -90,9 +90,9 @@
             "size": 91750400,
             "subtitle": "Additional features and fixes by Ryuk based on SCInsta | If you want to donate: - https://ko-fi.com/driftywinds",
             "tintColor": "C13584",
-            "version": "456.0.0",
-            "versionDate": "2026-11-17",
-            "versionDescription": "Updated to v454.0.0, RyukGram v1.5.1"
+            "version": "457.0.0",
+            "versionDate": "2026-11-24",
+            "versionDescription": "Updated to v457.0.0, RyukGram v1.6.0"
         },
         {
             "beta": false,
@@ -144,21 +144,21 @@
     "news": [
         {
             "appID": "com.google.ios.youtube",
-            "caption": "YouMod updated to 21.46.3",
-            "date": "2026-11-17",
+            "caption": "YouMod updated to 21.47.6",
+            "date": "2026-11-24",
             "identifier": "new-update",
             "notify": true,
             "tintColor": "e22a41",
-            "title": "YouMod v2.0.0 + Tweaks - 17th November 2026"
+            "title": "YouMod v2.0.0 + Tweaks - 24th November 2026"
         },
         {
             "appID": "com.burbn.instagram",
-            "caption": "RyukGram updated to 456.0.0",
-            "date": "2026-11-17",
+            "caption": "RyukGram updated to 457.0.0",
+            "date": "2026-11-24",
             "identifier": "new-update",
             "notify": true,
             "tintColor": "C13584",
-            "title": "RyukGram Latest - 17th November 2026"
+            "title": "RyukGram Latest - 24th November 2026"
         },
         {
             "appID": "com.spotify.client",
