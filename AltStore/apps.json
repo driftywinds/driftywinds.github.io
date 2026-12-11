@@ -77,7 +77,7 @@
             "beta": false,
             "bundleIdentifier": "com.burbn.instagram",
             "developerName": "Ryuk",
-            "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/cdc385ef-d61a-4d94-baee-67768fd7057R.ipa",
+            "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/ebdc0f97-bde6-42a0-8e35-84abebf587R2.ipa",
             "iconURL": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/refs/heads/master/AltStore/assets/Instagram_logo_2022.svg.png",
             "localizedDescription": "Just look up information for SCInsta if you're confused about usage",
             "name": "Instagram (RyukGram)",
@@ -90,9 +90,9 @@
             "size": 91750400,
             "subtitle": "Additional features and fixes by Ryuk based on SCInsta | If you want to donate: - https://ko-fi.com/driftywinds",
             "tintColor": "C13584",
-            "version": "457.0.0",
-            "versionDate": "2026-11-24",
-            "versionDescription": "Updated to v457.0.0, RyukGram v1.6.0"
+            "version": "458.0.0",
+            "versionDate": "2026-12-11",
+            "versionDescription": "Updated to v458.0.0, RyukGram v2.0.0"
         },
         {
             "beta": false,
@@ -153,12 +153,12 @@
         },
         {
             "appID": "com.burbn.instagram",
-            "caption": "RyukGram updated to 457.0.0",
-            "date": "2026-11-24",
+            "caption": "RyukGram updated to 458.0.0",
+            "date": "2026-12-11",
             "identifier": "new-update",
             "notify": true,
             "tintColor": "C13584",
-            "title": "RyukGram Latest - 24th November 2026"
+            "title": "RyukGram Latest - 11th December 2026"
         },
         {
             "appID": "com.spotify.client",
