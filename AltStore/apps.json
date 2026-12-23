@@ -17,22 +17,25 @@
             "contact": {
                 "web": "https://github.com/driftywinds/"
             },
-            "developerName": "Tonwalter888",
-            "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/70141015-6cd5-4c7e-90ad-7911d1cfd0YM.ipa",
+            "developerName": "Ace",
+            "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.41/b69b2cfd-8c9e-4f14-83d9-27678463c84Y.ipa",
             "iconURL": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
             "localizedDescription": "https://t.me/+rvcObIvOpctiMDI9\n\nA modified version of Youtube",
-            "name": "YouMod + Tweaks (driftywinds)",
+            "name": "YTKACE (driftywinds builds)",
             "screenshotURLs": [
-                "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr1.jpg",
-                "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr2.jpg",
-                "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/scr3.jpg"
+                "https://raw.githubusercontent.com/ramramzz/ytkace/refs/heads/main/screenshots/framed/settings.png",
+                "https://raw.githubusercontent.com/ramramzz/ytkace/refs/heads/main/screenshots/framed/video-download-menu.png",
+                "https://raw.githubusercontent.com/ramramzz/ytkace/refs/heads/main/screenshots/framed/audio-player.png",
+                "https://raw.githubusercontent.com/ramramzz/ytkace/refs/heads/main/screenshots/framed/glass-menu.png",
+                "https://raw.githubusercontent.com/ramramzz/ytkace/refs/heads/main/screenshots/framed/glass-quality-sheet.png",
+                "https://raw.githubusercontent.com/ramramzz/ytkace/refs/heads/main/screenshots/framed/glass-download.png"
             ],
             "size": 130097628,
-            "subtitle": "A flexible enhancer for YouTube on iOS | If you want to donate: - https://ko-fi.com/driftywinds",
+            "subtitle": "free, open-source YouTube enhancer and downloader for iOS with SponsorBlock, background playback, player controls, and interface customization. | If you want to donate: - https://ko-fi.com/driftywinds",
             "tintColor": "e22a41",
-            "version": "21.47.6",
-            "versionDate": "2026-11-24",
-            "versionDescription": "• Updated YouTube to 21.46.3\n• Tweak is using 2.0.0"
+            "version": "21.51.1",
+            "versionDate": "2026-12-23",
+            "versionDescription": "• Updated YouTube to 21.51.1\n• Tweak is using 1.3.1"
         },
         {
             "appPermissions": {
@@ -144,12 +147,12 @@
     "news": [
         {
             "appID": "com.google.ios.youtube",
-            "caption": "YouMod updated to 21.47.6",
-            "date": "2026-11-24",
+            "caption": "YTKACE updated to 21.51.1",
+            "date": "2026-12-23",
             "identifier": "new-update",
-            "notify": true,
+            "notify": false,
             "tintColor": "e22a41",
-            "title": "YouMod v2.0.0 + Tweaks - 24th November 2026"
+            "title": "YTKACE v1.3.1 + Tweaks - 23rd December 2026"
         },
         {
             "appID": "com.burbn.instagram",
